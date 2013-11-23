@@ -4,10 +4,10 @@ Welcome to the installer wiki!
 |:----------------------|------------|--------|------------|------------|------------------------------------|-------|
 | version               |            | 1_54_0 | 2.8.12.1   | 1.8.12     | 2.7.3/1.1.2/1.7.0/0.11.0/1.2.0  | 1.8.4.3 |
 | camphor.kudpc.kyoto-u.ac.jp | /LARGE0/hp120237/opt   | ○               | ○ | ○ | ○ | ○ |
-| k.aics.riken.jp             | /data/share002/opt     | 1_54_0-9993eb8f | | | | |
-| kashiwa.issp.u-tokyo.ac.jp  | /opt/nano/alps         | ○               | | | | |
-| maki.issp.u-tokyo.ac.jp     | /global/nano/alps      | 1_54_0-9993eb8f | | | | |
-| oakleaf-fx.cc.u-tokyo.ac.jp | /group/gc25/share/opt  | 1_54_0-9993eb8f | | | | |
+| k.aics.riken.jp             | /data/share002/opt     | 1_54_0-9993eb8f | fx10 | | | |
+| kashiwa.issp.u-tokyo.ac.jp  | /opt/nano/alps         | ○               | ○ | | | |
+| maki.issp.u-tokyo.ac.jp     | /global/nano/alps      | 1_54_0-9993eb8f | fx10 | | | |
+| oakleaf-fx.cc.u-tokyo.ac.jp | /group/gc25/share/opt  | 1_54_0-9993eb8f | fx10 | | | |
 | phi.aics.riken.jp           | /opt/local             | ○               | ○ | ○ | ○ | ○ |
 | psi.issp.u-tokyo.ac.jp      | /opt/nano/alps         | ○               | | | | |
 | psimic.issp.u-tokyo.ac.jp   | /home/wistaria/opt     | ○               | | | | |
