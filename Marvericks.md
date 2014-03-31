@@ -24,3 +24,5 @@
          sudo port select --set mpi openmpi-gcc48-fortran
          sudo port install python27 py27-ipython py27-scipy py27-matplotlib
          sudo port install cmake hdf5-18 +threadsafe wget git
+
+7. installer https://github.com/wistaria/installer を使い、env, boost, alps をインストールする
