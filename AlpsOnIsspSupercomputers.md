@@ -59,7 +59,7 @@ python /home/issp/materiapps/alps/sample-script/plot.py
    1. 環境変数(PATH, LD_LIBRARY_PATH, PYTHONPATH, ALPS_HOME)の設定:
 
       ```
-source /home/issp/materiapps/alps/alpsvars.sh
+source /global/app/materiapps/alps/alpsvars.sh
 ```
    2. パラメータの準備
 
@@ -69,24 +69,20 @@ cd alps-run
 cp $ALPS_HOME/tutorials/mc-02-susceptibilities/parm2c .
 parameter2xml parm2c
 ```
-   3. ジョブスクリプト([run.sh](https://gist.github.com/wistaria/6c0de120535e01903178))の準備
+   3. ジョブスクリプト([run.sh](https://gist.github.com/wistaria/2e55f847ba44c6d01163))の準備
 
       ```
-cp /home/issp/materiapps/alps/sample-script/run.sh .
+cp /global/app/materiapps/alps/sample-script/run.sh .
 ```
    4. ジョブのサブミット
 
       ```
-bsub < run.sh
+pjsub run.sh
 ```
    5. 結果のプロット([plot.py](https://gist.github.com/wistaria/ee4cf2d7b01bfa8d8a85))
 
       ```
-python /home/issp/materiapps/alps/sample-script/plot.py
-```
-
-* 環境変数(PATH, LD_LIBRARY_PATH, PYTHONPATH, ALPS_HOME)の設定:
-
-   ```
 source /global/app/materiapps/alps/alpsvars.sh
+loop --evaluate parm2c.in.xml
+python /global/app/materiapps/alps/sample-script/plot.py
 ```
