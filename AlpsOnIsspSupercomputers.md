@@ -21,4 +21,42 @@
   * Python: 2.7.3 with Numpy (1.7.0), Scipy (0.11.0), Matplotlib (1.2.0), iPython (1.2.0)
 
 ### システムB (kashiwa)
+* インストール場所: /home/issp/materiapps/alps
+* サンプルスクリプト: /home/issp/materiapps/alps/sample-script
+* 実行例: [量子ハイゼンベルグモデルの磁化率計算](http://alps.comp-phys.org/mediawiki/index.php/ALPS_2_Tutorials:MC-02_Susceptibilities/ja)
+   1. 環境変数(PATH, LD_LIBRARY_PATH, PYTHONPATH, ALPS_HOME)の設定:
+
+      ```
+source /home/issp/materiapps/alps/alpsvars.sh
+```
+   2. パラメータの準備
+
+      ```
+mkdir alps-run
+cd alps-run
+cp $ALPS_HOME/tutorials/mc-02-susceptibilities/parm2c .
+parameter2xml parm2c
+```
+   3. ジョブスクリプト([run.sh](https://gist.github.com/wistaria/6c0de120535e01903178))の準備
+
+      ```
+cp /home/issp/materiapps/alps/sample-script/run.sh .
+```
+   4. ジョブのサブミット
+
+      ```
+bsub < run.sh
+```
+   5. 結果のプロット([plot.py](https://gist.github.com/wistaria/ee4cf2d7b01bfa8d8a85))
+
+      ```
+python /home/issp/materiapps/alps/sample-script/plot.py
+```
+
 ### システムC (maki)
+* インストール場所: /global/app/materiapps/alps
+* 環境変数(PATH, LD_LIBRARY_PATH, PYTHONPATH, ALPS_HOME)の設定:
+
+   ```
+source /global/app/materiapps/alps/alpsvars.sh
+```
