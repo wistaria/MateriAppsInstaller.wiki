@@ -82,7 +82,6 @@ pjsub run.sh
    5. 結果のプロット([plot.py](https://gist.github.com/wistaria/ee4cf2d7b01bfa8d8a85))
 
       ```
-source /global/app/materiapps/alps/alpsvars.sh
 loop --evaluate parm2c.in.xml
 python /global/app/materiapps/alps/sample-script/plot.py
 ```
