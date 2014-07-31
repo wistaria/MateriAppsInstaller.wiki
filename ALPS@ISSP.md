@@ -12,11 +12,6 @@
 * ALPS 簡易チュートリアル: http://ma.cms-initiative.jp/ja/listapps/alps/alps-tutorial
 * ALPS Web 講習会: http://ma.cms-initiative.jp/ja/listapps/alps/ju6d5o/llgd83
 
-## 問い合わせ先
-
-* 藤堂眞治 (東大院理/東大物性研) wistaria@phys.s.u-tokyo.ac.jp
-* [ALPSフォーラム@MateriApps](http://ma.cms-initiative.jp/ja/community/materiapps-messageboard/alps)
-
 ## 物性研でのALPSの利用方法
 * インストールされているバージョン
   * ALPS: 2.2.b3-r7482 (2014/06/23)
@@ -90,3 +85,8 @@ pjsub run.sh
 loop --evaluate parm2c.in.xml
 python /global/app/materiapps/alps/sample-script/plot.py
 ```
+
+## 問い合わせ先
+
+* 藤堂眞治 (東大院理/東大物性研) wistaria@phys.s.u-tokyo.ac.jp
+* [ALPSフォーラム@MateriApps](http://ma.cms-initiative.jp/ja/community/materiapps-messageboard/alps)
