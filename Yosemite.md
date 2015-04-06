@@ -23,6 +23,4 @@
          sudo port install openmpi-gcc49
          sudo port select --set mpi openmpi-gcc49-fortran
          sudo port install python27 py27-ipython py27-scipy py27-matplotlib
-         sudo port install cmake fftw-3 +gfortran hdf5-18 +threadsafe wget git
-
-7. installer https://github.com/wistaria/installer を使い、env, boost, alps をインストールする
+         sudo port install cmake fftw-3 +gfortran hdf5-18 +threadsafe wget git qt4-mac
