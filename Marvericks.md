@@ -17,11 +17,10 @@
 
 6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール
 
-         sudo port install wget
-         wget https://gist.github.com/wistaria/84965fc61e343301692c/raw/fce7206884f10f307d55b6da1daac3ea393572b5/ports.sh         
+         curl -O https://gist.github.com/wistaria/84965fc61e343301692c/raw/fce7206884f10f307d55b6da1daac3ea393572b5/ports.sh         
          sudo sh ports.sh
 
 7. 追加の ports
 
-         wget https://gist.github.com/wistaria/ffaf79953125d5d6068a/raw/39d766cad95d8643403dfcb6e10622543a3dc187/ports-extra.sh
+         curl -O https://gist.github.com/wistaria/ffaf79953125d5d6068a/raw/39d766cad95d8643403dfcb6e10622543a3dc187/ports-extra.sh
          sudo sh ports-extra.sh
