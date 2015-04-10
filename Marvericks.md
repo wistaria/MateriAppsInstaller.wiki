@@ -17,13 +17,18 @@
 
 6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール
 
-         sudo port selfupdate
+         sudo port selfupdate         
          sudo port install gcc49
          sudo port select --set gcc mp-gcc49
          sudo port install openmpi-gcc49
          sudo port select --set mpi openmpi-gcc49-fortran
-         sudo port install python27 py27-ipython py27-scipy py27-matplotlib py27-zmq py27-jinja2
-         sudo port install scalapack +gcc49 +openmpi fftw-3 +gfortran hdf5-18 +threadsafe cmake wget subversion git
+         sudo port install wget subversion scalapack +gcc49 +openmpi fftw-3 +gfortran
+         sudo port install cmake
+         sudo port install qt4-dev
+         sudo port install hdf5-18 +threadsafe
+         sudo port install python27 py27-scipy py27-matplotlib
+         sudo port install python27 py27-ipython py27-zmq py27-jinja2
+         sudo port install git
 
 7. 追加の ports
 
