@@ -15,12 +15,20 @@
          curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.3.3-10.10-Yosemite.pkg
          open MacPorts-2.3.3-10.10-Yosemite.pkg
 
-6. 必要なports (GCC, OpenMPI, Python, CMake, HDF5, wget, git)をインストール
+6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール
 
          sudo port selfupdate
-         sudo port install gcc48
-         sudo port select --set gcc mp-gcc48
-         sudo port install openmpi-gcc48
-         sudo port select --set mpi openmpi-gcc48fortran
-         sudo port install python27 py27-ipython py27-scipy py27-matplotlib
-         sudo port install cmake hdf5-18 +threadsafe wget git
+         sudo port install gcc49
+         sudo port select --set gcc mp-gcc49
+         sudo port install openmpi-gcc49
+         sudo port select --set mpi openmpi-gcc49-fortran
+         sudo port install python27 py27-ipython py27-scipy py27-matplotlib py27-zmq py27-jinja2
+         sudo port install scalapack +gcc49 +openmpi fftw-3 +gfortran hdf5-18 +threadsafe cmake wget subversion git
+
+7. 追加の ports
+
+         sudo port install py27-docutils py27-pysvn py27-mechanize py27-pysvn
+         sudo port install py27-psutil py27-wxpython-2.8 py27-opengl
+         sudo port install emacs emacs-app ispell python-mode.el
+         sudo port install gnuplot graphviz graphviz-gui gvedit
+         sudo port install xlsx2csv nkf
