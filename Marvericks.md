@@ -1,4 +1,4 @@
-# Mac OS X (Marvericks)のコンパイル環境設定
+# Mac OS X (Yosemite)のコンパイル環境設定
 
 1. Mac OS X Marvericks をクリーンインストール
 2. App Store から Xcode をインストール
@@ -12,8 +12,8 @@
 
 5. MacPorts をインストール
 
-         curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.2.1-10.9-Mavericks.pkg
-         open MacPorts-2.2.1-10.9-Mavericks.pkg
+         curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.3.3-10.10-Yosemite.pkg
+         open MacPorts-2.3.3-10.10-Yosemite.pkg
 
 6. 必要なports (GCC, OpenMPI, Python, CMake, HDF5, wget, git)をインストール
 
@@ -21,6 +21,6 @@
          sudo port install gcc48
          sudo port select --set gcc mp-gcc48
          sudo port install openmpi-gcc48
-         sudo port select --set mpi openmpi-gcc48-fortran
+         sudo port select --set mpi openmpi-gcc48fortran
          sudo port install python27 py27-ipython py27-scipy py27-matplotlib
          sudo port install cmake hdf5-18 +threadsafe wget git
