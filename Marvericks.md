@@ -24,7 +24,7 @@
          sudo port select --set mpi openmpi-gcc49-fortran
          sudo port install wget subversion scalapack +gcc49 +openmpi fftw-3 +gfortran
          sudo port install cmake
-         sudo port install qt4-dev
+         sudo port install qt4-mac
          sudo port install hdf5-18 +threadsafe
          sudo port install python27 py27-scipy py27-matplotlib
          sudo port install python27 py27-ipython py27-zmq py27-jinja2
