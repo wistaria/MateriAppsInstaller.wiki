@@ -8,7 +8,7 @@
 
 4. Xcodeコマンドラインツールをインストール
 
-         xcode-select —install
+         sudo xcode-select —install
 
 5. MacPorts をインストール
 
@@ -17,7 +17,7 @@
 
 6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール
 
-         curl -O https://gist.github.com/wistaria/84965fc61e343301692c/raw/fce7206884f10f307d55b6da1daac3ea393572b5/ports.sh         
+         wget curl -O https://gist.github.com/wistaria/84965fc61e343301692c/raw/fce7206884f10f307d55b6da1daac3ea393572b5/ports.sh         
          sudo sh ports.sh
 
 7. 追加の ports
