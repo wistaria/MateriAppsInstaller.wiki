@@ -15,12 +15,12 @@
          curl -O https://distfiles.macports.org/MacPorts/MacPorts-2.3.3-10.10-Yosemite.pkg
          open MacPorts-2.3.3-10.10-Yosemite.pkg
 
-6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール [スクリプト](https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports.sh)
+6. 必要な ports (GCC, OpenMPI, Python, CMake, HDF5, wget, git他)をインストール ([スクリプト](https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports.sh))
 
          curl -L -O https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports.sh        
          sudo sh ports.sh
 
-7. 追加の ports [スクリプト](https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports-extra.sh)
+7. 追加の ports (emacs, gnuplot, wxPython他) ([スクリプト](https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports-extra.sh))
 
          curl -L -O https://github.com/wistaria/MateriAppsInstaller/raw/master/macosx/ports-extra.sh        
          sudo sh ports-extra.sh
