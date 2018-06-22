@@ -8,7 +8,7 @@
 
 4. Xcodeコマンドラインツールをインストール
 
-         sudo xcode-select —install
+         sudo xcode-select —-install
 
 5. MacPorts をインストール
 
